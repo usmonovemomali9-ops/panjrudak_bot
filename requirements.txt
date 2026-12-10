@@ -1,0 +1,5 @@
+aiogram
+supabase
+pandas
+openpyxl
+python-dotenv
